@@ -3,15 +3,46 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TravelBloom - Travel Recommendation</title>
+    <title>TravelBloom - Explore Dream Destinations</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; background-color: #f4f7f6; color: #333; }
+        nav { background-color: #004d40; padding: 15px 30px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
+        nav a { color: white; text-decoration: none; margin-right: 20px; font-weight: bold; }
+        nav a:hover { text-decoration: underline; }
+        .brand { color: #80cbc4; font-size: 1.4em; font-weight: bold; }
+        .search-bar input { padding: 7px 12px; border-radius: 4px; border: none; width: 220px; }
+        .search-bar button { padding: 7px 14px; border: none; border-radius: 4px; background-color: #00897b; color: white; cursor: pointer; font-weight: bold; }
+        .search-bar button.clear-btn { background-color: #757575; }
+        .hero { background: linear-gradient(rgba(0, 77, 64, 0.75), rgba(0, 77, 64, 0.75)), url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1400&q=80') center/cover no-repeat; color: white; padding: 90px 30px; text-align: center; }
+        .hero h1 { font-size: 2.8em; margin-bottom: 15px; }
+        .hero p { font-size: 1.2em; max-width: 700px; margin: 0 auto 25px; line-height: 1.6; }
+        .cta-btn { background-color: #ff7043; color: white; padding: 12px 26px; border: none; border-radius: 5px; font-size: 1em; font-weight: bold; cursor: pointer; text-decoration: none; }
+        #results { max-width: 1000px; margin: 30px auto; padding: 0 20px; display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+    </style>
 </head>
 <body>
     <nav>
-        <a href="index.html">Home</a> |
-        <a href="about_us.html">About Us</a> |
-        <a href="contact_us.html">Contact Us</a>
+        <div class="brand">TravelBloom</div>
+        <div>
+            <a href="index.html">Home</a>
+            <a href="about_us.html">About Us</a>
+            <a href="contact_us.html">Contact Us</a>
+        </div>
+        <div class="search-bar">
+            <input type="text" id="conditionInput" placeholder="Enter a destination or keyword">
+            <button id="btnSearch">Search</button>
+            <button id="btnClear" class="clear-btn">Clear</button>
+        </div>
     </nav>
-    <h1>Welcome to TravelBloom</h1>
-    <p>Discover your next dream destination with personalized travel recommendations around the world.</p>
+
+    <section class="hero">
+        <h1>Explore Your Dream Destination</h1>
+        <p>Welcome to TravelBloom! We help you discover breathtaking beaches, historic temples, and vibrant countries tailored to your travel style. Start exploring your next adventure today.</p>
+        <a href="contact_us.html" class="cta-btn">Book Now</a>
+    </section>
+
+    <div id="results"></div>
+
+    <script src="travel_recommendation.js"></script>
 </body>
 </html>
